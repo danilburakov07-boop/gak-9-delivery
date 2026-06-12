@@ -1,0 +1,114 @@
+@font-face {
+    font-family:Poppins-SemiBold ;
+    src: url(../font/Poppins-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: Poppins-Bold;
+    src: url(../font/Poppins-Bold.ttf);
+}
+
+@font-face {
+    font-family: Poppins-Medium;
+    src: url(../font/Poppins-Medium.ttf);
+}
+
+@font-face {
+    font-family:Poppins-Regular ;
+    src: url(../font/Poppins-Regular.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family:Poppins-SemiBold ;
+}
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header{
+    padding: 44px 88px;
+}
+
+header a{
+    color: #000000;
+    font-size: 20px;
+}
+
+ button{
+    font-size: 20px;
+    background-color: #FDC72D;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 61px;
+}
+
+header ul{
+    width: 563px;
+}
+
+header i{
+    font-size: 34px;
+}
+
+header a.active{
+    position: relative;
+}
+
+header a.active::before{
+    content: "";
+    width: 5px;
+    height: 5px;
+    background-color: #000000;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    margin-left: -2.5%;
+}
+
+.index, .about{
+    padding: 0 88px;
+}
+
+.index h2{
+    font-size: 60px;
+    width: 466px;
+}
+
+.index p{
+    font-size: 20px;
+    font-family: Poppins-Regular;
+    color: #777776;
+    width: 394px;
+    margin: 36px 0 52px 0;
+}
+
+/* ===========
+
+    about.html styles
+
+    S T A R T
+
+===========*/
+
+.about h2{
+    font-size: 40px;
+    font-family:Poppins-Medium ;
+    width: 461px;
+}
+
+.about p{
+    font-size: 20px;
+    font-family: Poppins-Medium;
+    color: #777776;
+    width: 511px;
+    margin-top: 31px;
+}
